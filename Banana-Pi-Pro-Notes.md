@@ -5,3 +5,20 @@ It's basically a step-by-step follow up of [this page from lemaker forum](http:/
 
 
 ### Prepare your MicroSD card for the Banana Pro ###
+
+Hook up the SD in the PC.
+
+- In a terminal, run the sudo fdisk -l command to check the MicroSD card node.
+    fdisk -l
+- Run the sudo umount /dev/sdxx to unmount all the partitions of the MicroSD card.
+- Run the sudo fdisk /dev/sdx command. Use the o command to delete all partition of MicroSD card and use the n command to add one new partition. Use the w command to save change.
+- Run the sudo mkfs.vfat /dev/sdx1 command to format the new created partition of MicroSD card as FAT32.
+(x should be replaced according to your MicroSD card node as discovered in point vi above)
+You can also jump this step under Linux, because write image command dd under Linux will format the MicroSD card automatically.
+- Download the OS image from the Downloads webpage.
+Unzip the download file to get the OS image (should have the extension .img). To do this.
+Windows: Right click on the file and choose “Extract all”.
+Linux: Run unzip [path]/[downloaded filename] command.
+If the filename extension is .tgz, run tar zvxf [path]/[downloaded filename] command.
+Ensure that neither the file name of the image you're using or the path contain any spaces (or other odd characters, for that matter).
+Write the image file to the MicroSD card.
