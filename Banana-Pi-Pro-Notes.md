@@ -27,6 +27,23 @@ This is what I have back from the terminal
 
 then typed 
  `o`
+I have this in return
+`Building a new DOS disklabel with disk identifier 0x0e37b43d.`
+`Changes will remain in memory only, until you decide to write them.`
+`After that, of course, the previous content won't be recoverable.`
+
+`Warning: invalid flag 0x0000 of partition table 4 will be corrected by w(rite)`
+
+I'll go for an 'n'
+
+`Command (m for help): n`
+`Partition type:`
+   `p   primary (0 primary, 0 extended, 4 free)`
+   `e   extended`
+`Select (default p): `
+`Using default response p`
+
+then confrim twice with a double enter. Finalize the writing with 'w'
 
 
 
