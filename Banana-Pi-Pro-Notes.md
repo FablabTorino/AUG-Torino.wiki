@@ -52,13 +52,8 @@ then confrim twice with a double enter. Finalize the writing with 'w'
 
 cd ./BananaProImages
 
-- Run the sudo mkfs.vfat /dev/sdx1 command to format the new created partition of MicroSD card as FAT32.
-(x should be replaced according to your MicroSD card node as discovered in point vi above)
-You can also jump this step under Linux, because write image command dd under Linux will format the MicroSD card automatically.
-- Download the OS image from the Downloads webpage.
-Unzip the download file to get the OS image (should have the extension .img). To do this.
-Windows: Right click on the file and choose “Extract all”.
-Linux: Run unzip [path]/[downloaded filename] command.
-If the filename extension is .tgz, run tar zvxf [path]/[downloaded filename] command.
-Ensure that neither the file name of the image you're using or the path contain any spaces (or other odd characters, for that matter).
-Write the image file to the MicroSD card.
+- Run the sudo dd bs=4M if=[path]/[imagename] of=/dev/sdx command to write image file to Microsd card. Wait patiently to successfully complete writing. Please note that block size set to 4M will work most of the time, if not, please try 1M, although 1M will take considerably longer. You can use watch -n5 'sudo kill -USR1 $(pgrep ^dd)' in another terminal to have the progress printed out while you are waiting (it's going to take some time....
+
+`(terminal 1) sudo dd bs=4M if=/home/davide/BananaProImages/Lubuntu_For_BananaPro_v1412.img of=/dev/sdb`
+
+`(terminal 2) watch -n5 'sudo kill -USR1 $(pgrep ^dd)'`
