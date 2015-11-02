@@ -9,7 +9,9 @@ It's basically a step-by-step follow up of [this page from lemaker forum](http:/
 Hook up the SD in the PC.
 
 - In a terminal, run the sudo fdisk -l command to check the MicroSD card node.
+
     fdisk -l
+
 - Run the sudo umount /dev/sdxx to unmount all the partitions of the MicroSD card.
 - Run the sudo fdisk /dev/sdx command. Use the o command to delete all partition of MicroSD card and use the n command to add one new partition. Use the w command to save change.
 - Run the sudo mkfs.vfat /dev/sdx1 command to format the new created partition of MicroSD card as FAT32.
