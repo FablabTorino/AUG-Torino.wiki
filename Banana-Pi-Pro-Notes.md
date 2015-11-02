@@ -12,6 +12,13 @@ Hook up the SD in the PC.
 
 `    fdisk -l`
 
+This is what I have back from the terminal
+
+`  Device Boot      Start         End      Blocks   Id  System`
+`/dev/sdb1            8192    15646719     7819264    b  W95 FAT32`
+
+
+
 - Run the sudo umount /dev/sdxx to unmount all the partitions of the MicroSD card.
 - Run the sudo fdisk /dev/sdx command. Use the o command to delete all partition of MicroSD card and use the n command to add one new partition. Use the w command to save change.
 - Run the sudo mkfs.vfat /dev/sdx1 command to format the new created partition of MicroSD card as FAT32.
