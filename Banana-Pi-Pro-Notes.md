@@ -36,6 +36,7 @@ I have this in return
 
 I'll go for an 'n'
 
+
 `Command (m for help): n`
 `Partition type:`
    `p   primary (0 primary, 0 extended, 4 free)`
@@ -45,7 +46,11 @@ I'll go for an 'n'
 
 then confrim twice with a double enter. Finalize the writing with 'w'
 
+- go to the folder you've donwnloaded the images from the [Banana Pi Pro](http://forum.lemaker.org/portal.php?mod=list&catid=4) site, in my case ~/BananaProImages in my home directory. 
 
+> NOTE: I've previously unzipped the images from *.zip or *.tgz files using my desktop environment!
+
+cd ./BananaProImages
 
 - Run the sudo mkfs.vfat /dev/sdx1 command to format the new created partition of MicroSD card as FAT32.
 (x should be replaced according to your MicroSD card node as discovered in point vi above)
