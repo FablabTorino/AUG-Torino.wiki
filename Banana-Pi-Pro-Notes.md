@@ -1,8 +1,7 @@
 At some point I bought a Banana Pi Pro. 
 On October the 28th I showed up at AUG Torino and successfully booted a Banana with the precious help of Enkel.
 
-It's basically a step-by-step follow up of [this page from lemaker forum](http://forum.lemaker.org/article-31-1.html) 
-
+This is a a step-by-step follow-up of [this page from lemaker forum](http://forum.lemaker.org/article-31-1.html), with some minor n00b edits. I'm assuming you are running a Linux installations. I hope somebody is able to go throught the steps and create a easy-to-use step-by-step for iOS and Windows. 
 
 ### Prepare your MicroSD card for the Banana Pro ###
 
@@ -15,9 +14,8 @@ Hook up the SD in the PC.
 This is what I have back from the terminal
 
 `     Device Boot      Start         End      Blocks   Id  System`
+
 `    /dev/sdb1            8192    15646719     7819264    b  W95 FAT32`
-
-
 
 - Run the sudo umount /dev/sdxx to unmount all the partitions of the MicroSD card.
 - Run the sudo fdisk /dev/sdx command. Use the o command to delete all partition of MicroSD card and use the n command to add one new partition. Use the w command to save change.
