@@ -3,3 +3,5 @@ On October the 28th I showed up at AUG Torino and successfully booted a Banana w
 
 It's basically a step-by-step follow up of [this page from lemaker forum](http://forum.lemaker.org/article-31-1.html) 
 
+
+### Prepare your MicroSD card for the Banana Pro ###
