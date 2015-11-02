@@ -14,8 +14,8 @@ Hook up the SD in the PC.
 
 This is what I have back from the terminal
 
-`  Device Boot      Start         End      Blocks   Id  System`
-`/dev/sdb1            8192    15646719     7819264    b  W95 FAT32`
+`     Device Boot      Start         End      Blocks   Id  System`
+`    /dev/sdb1            8192    15646719     7819264    b  W95 FAT32`
 
 
 
