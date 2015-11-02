@@ -17,8 +17,19 @@ This is what I have back from the terminal
 
 `    /dev/sdb1            8192    15646719     7819264    b  W95 FAT32`
 
-- Run the sudo umount /dev/sdxx to unmount all the partitions of the MicroSD card.
-- Run the sudo fdisk /dev/sdx command. Use the o command to delete all partition of MicroSD card and use the n command to add one new partition. Use the w command to save change.
+- Run the sudo umount /dev/sdxx to unmount all the partitions of the MicroSD card. In my case:
+
+`sudo umount /dev/sdb1`
+
+- Run the sudo fdisk /dev/sdx command. Use the o command to delete all partition of MicroSD card and use the n command to add one new partition. Use the w command to save change. I typed:
+
+`sudo fdisk /dev/sdb`
+
+then typed 
+ `o`
+
+
+
 - Run the sudo mkfs.vfat /dev/sdx1 command to format the new created partition of MicroSD card as FAT32.
 (x should be replaced according to your MicroSD card node as discovered in point vi above)
 You can also jump this step under Linux, because write image command dd under Linux will format the MicroSD card automatically.
