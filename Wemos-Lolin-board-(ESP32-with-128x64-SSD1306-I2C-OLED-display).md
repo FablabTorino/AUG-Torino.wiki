@@ -1,3 +1,6 @@
+First, make sure to have installed the driver for the Silicon Labs CP210x USB to UART Bridge Virtual COM Port (VCP). The driver files for your OS are available at this link:
+https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
+
 To install esp32 core on Arduino follow the instructions on this page (needs git):
 https://github.com/espressif/arduino-esp32#installation-instructions
 
@@ -11,7 +14,7 @@ Use the settings from the product page on aliexpress: https://www.aliexpress.com
 
 * board name WEMOS LOLIN32
 * flash frequency 80Mhz (or 40Mhz to go slower)
-* upload speed 921600
+* upload speed 921600 baud
 * port (whichever your system chooses)
 
 From the library examples load:
