@@ -30,3 +30,5 @@ On this board the I2C communication pins to the OLED display are pin5 (SDA) and 
 Load program.
 
 Success!
+
+![Pinout](https://ae01.alicdn.com/kf/HTB14YKsRpXXXXXSaXXXq6xXFXXXa.jpg)
