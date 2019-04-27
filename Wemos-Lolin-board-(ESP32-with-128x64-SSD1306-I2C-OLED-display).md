@@ -3,7 +3,7 @@ This board is available on [AliExpress](https://www.aliexpress.com/item/Lolin-ES
 First, make sure to have installed the driver for the Silicon Labs CP210x USB to UART Bridge Virtual COM Port (VCP). The driver files for your OS are available at this link:
 https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
 
-To install ESP32 core on Arduino follow the instructions on this page (needs git):
+To install ESP32 core on Arduino follow the instructions on this page:
 https://github.com/espressif/arduino-esp32#installation-instructions
 
 Download the display library in .zip for easier import on Arduino IDE: https://github.com/squix78/esp8266-oled-ssd1306
