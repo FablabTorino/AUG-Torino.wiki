@@ -31,4 +31,4 @@ Load program.
 
 Success!
 
-![Pinout](https://ae01.alicdn.com/kf/HTB14YKsRpXXXXXSaXXXq6xXFXXXa.jpg)
+![Pinout with SDA/SCL](https://i0.wp.com/randomnerdtutorials.com/wp-content/uploads/2019/07/lolin32-oled-pinout.jpg?resize=1024%2C590&ssl=1)
